@@ -1,0 +1,84 @@
+
+.header {
+    background-color: rgb(30, 77, 92);
+    padding: 15px;
+    text-align: center;
+    color: white;
+}
+body {
+text-align: center;
+}
+
+.header h2 {
+    font-size: xx-large;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+form button:hover{
+  transform: scale(1.1);
+}
+button{
+  background-color: rgb(206, 217, 49);
+  color: white;
+  padding: 15px;
+  border-radius: 5px;
+}
+.container {
+display: inline-block;
+width: 450px;
+background-color: rgba(45, 148, 182, 0.537);
+padding: 30px;
+border-radius: 10px;
+margin-top: 50px;
+margin-bottom: 20px;
+}
+.box {
+    margin: 20px;
+    padding: 20px;
+    text-align: start;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: large;
+}
+h2{
+  background-color: rgb(30, 77, 92);
+  padding: 10px;
+  padding-bottom: 20px;
+  color: white;
+}
+*{
+  padding: 0px;
+  margin: 0px;
+}
+body{
+    background-image: url("hospital.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+footer{
+  text-align: center;
+  padding: 10px;
+  background-color: rgb(30, 77, 92);
+  color: white;
+  line-height: 1.8;
+}
+.form-group {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.form-group input{
+  color: rgb(91, 162, 203);
+}
